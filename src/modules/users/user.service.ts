@@ -26,7 +26,8 @@ const getSingleUserFromDB = async (id:string)=>{
         `,
       [id],
     );
-    return result
+    delete result.rows[0].password
+    return result.rows[0]
 }
 const updateUserFromDB = async (id:string,payload:Partial<IUser>)=>{
     const { name, email, age, password,roll } = payload;
