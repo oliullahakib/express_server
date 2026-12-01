@@ -204,3 +204,9 @@ Method: GET | URL : /api/v1/users/10 | Time: 1796137120322
 Method: GET | URL : /api/v1/users/1 | Time: 1796137126026
 
 Method: GET | URL : /api/v1/users/1 | Time: 1796137217946
+
+Method: GET | URL : /api/v1//users/1 | Time: 1796139183823
+
+Method: GET | URL : /api/v1/users/1 | Time: 1796139218256
+
+Method: GET | URL : /api/v1/users/1 | Time: 1796139750563
